@@ -2,7 +2,7 @@
 
 Three reproducible, small-scale computational chemistry projects covering analytical chemistry, spectroscopy, and experimental design. The goal is to demonstrate sound quantitative workflows, clear plots, and honest interpretation.
 
-**All input datasets are simulated.** No wet-lab measurements, proprietary formulations, coursework data, or Rust-Oleum data are included. The portfolio demonstrates analysis methods, not completed laboratory experiments or validated product formulations.
+**All input datasets are simulated.** No wet-lab measurements, proprietary formulations, coursework data, or employer data are included. The portfolio demonstrates analysis methods, not completed laboratory experiments or validated product formulations.
 
 ## Projects at a glance
 
